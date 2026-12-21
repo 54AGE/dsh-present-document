@@ -1,5 +1,7 @@
 # dsh-present-document
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > DeepSeek Harness（DSH）插件：把一份 Markdown 文档**推到 Web GUI 右侧侧边栏**打开——只读展示
 > 任何"正文需要独立阅读、聊天里只留索引"的场合都适用：审查报告、方案对比、长清单、宽表格。
 
